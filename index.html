@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindEase - Your AI Mental Wellness Companion</title>
+    <meta name="description" content="Meet Mira, your compassionate AI wellness companion. Track moods, journal thoughts, and receive caring support on your mental health journey." />
+    <meta name="author" content="MindEase" />
+
+    <meta property="og:title" content="MindEase - AI Mental Wellness & Self-Care Assistant" />
+    <meta property="og:description" content="Your caring AI companion for mental wellness. Chat with Mira for emotional support, track your moods, and journal your thoughts in a safe space." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script type="module">
+      import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+      
+      createChat({
+        webhookUrl: 'https://khanrohail.app.n8n.cloud/webhook/f7c14cab-b5af-4530-8ce0-021ff12847af/chat'
+      });
+    </script>
+  </body>
+</html>
